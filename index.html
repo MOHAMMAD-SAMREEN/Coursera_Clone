@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coursera Plus | Unlimited Access to 10,000+ Online Courses</title>
+    <!-- favicon -->
+    <link rel="icon"
+        href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAIAAAD8GO2jAAAC/ElEQVRIid1WS0hUYRT+/jsPHefhpGiRFZZOk4/AB6EIBZmEgatEKYgWtekBabYIN22ESIQkceNKpBYSShRJL4OclEiiRM0xJx0UaRBfM87Lmbnz/y1Smblz7zhis6izPPfc8/3//b7vnEtQO4p4BhfX7v8FgDymKgYEGPwMQQYGAOAAOYGSQE52B8AALwVFY5X+dKHuSEaiTiOjFEuOgNnq6f3o6DY5kSyDUhKGRFMRz+Chj2/tv3QuXarE7uSbOucfPl9FqhxiKNIAPlZ6QNHfclStkklfcCO+TjqLG2ag5iI5lSDZzyoNCZ/ac2LpDqDomHbhSQ7W6QZD2wBQ6FXcqxZjLK23Ij1Fae0wwkUFeTGSV4ODHYbItGXO+2xgeWLOp0nkyvLUNRVpinAJjUy5oOHAEEpGBAc8q85V9TQJAeparW0v7NBxkJEt1ZqaD58sTAYwZnHVPJj9YeOh4QRUR9xgndVXCzVz5f5055AL6SHFSoIknLo987Y5s3dgteONA3tk0Ip88IgbLPG0v5CEnGJ4fK2kfhqpEo5xUygJFJI+CH+NMkOmkoQXd71ehlZaS+pthk34Y4r8fUpBxXuzJ8aBEgOAWMi5babNTgA4MmbzCyrO5ieB/2sA+DnrpzTMjler0mAPSjZwUrhFDCwBACCRGxxxhCbystSNtSlwRGAwwMaPtmX3NR6Eh2Jd6OE/IUPedQHi8oLvYkVqaO7MCb0GwXcmJziAAkHAy0DZl0dZBUaN4ZDq3oW91Ok3fXYjSWg0sWm6EvzWnl1g1AjTjkDf0Ipl3pegIMVGdWVZiqDAtuQvvWOZ89KoowIABTjQ7uNkh/IxWz25N6agCzONmEw5IMDKGyZ31P3Xoi/3piXSkhI+UJAPVn/RtQmnOyaFDn9fy7hshlpIgDQAgATybZHXnR/verkQpfXqGl/Xai2pm4ZWJtos6k7G5tIP4m6VvrxIl7W19O2BCaunx2R/OujaxdIPhYnXb8vmMaAkUY4ZJf79X8e4A/wG3lgcL+Borp0AAAAASUVORK5CYII=">
+    <!-- stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    <!-- cdn link -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <!--font awesome -->
+    <script src="https://kit.fontawesome.com/1bb0b2cac3.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <!-- navbar -->
+    <nav class="nav">
+        <a class="nav-link active" aria-current="page" href="#">For Individuals</a>
+        <a class="nav-link" href="#">For Businesses</a>
+        <a class="nav-link" href="#">For Universities</a>
+        <a class="nav-link" href="#">For Government</a>
+    </nav>
+    <nav class="navbar navbar-expand-lg bg-light px-3 mr-2">
+        <!-- Logo -->
+        <a class="navbar-brand" href="#">
+            <img src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPCEtLSBHZW5lcmF0b3I6IEFkb2JlIElsbHVzdHJhdG9yIDE2LjIuMCwgU1ZHIEV4cG9ydCBQbHVnLUluIC4gU1ZHIFZlcnNpb246IDYuMDAgQnVpbGQgMCkgIC0tPgo8IURPQ1RZUEUgc3ZnIFBVQkxJQyAiLS8vVzNDLy9EVEQgU1ZHIDEuMS8vRU4iICJodHRwOi8vd3d3LnczLm9yZy9HcmFwaGljcy9TVkcvMS4xL0RURC9zdmcxMS5kdGQiPgo8c3ZnIHZpZXdCb3g9IjAgMCAxMTU1IDE2NCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGNsaXAtcnVsZT0iZXZlbm9kZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLW1pdGVybGltaXQ9IjIiPjxwYXRoIGQ9Ik0xNTkuNzUgODEuNTRjMC00NC40OSAzNi42My04MC40NyA4Mi40My04MC40NyA0Ni4xMiAwIDgyLjc2IDM2IDgyLjc2IDgwLjQ3IDAgNDQuMTYtMzYuNjQgODAuOC04Mi43NiA4MC44LTQ1LjggMC04Mi40My0zNi42OC04Mi40My04MC44em0xMjUuNjEgMGMwLTIyLjI0LTE5LjMtNDEuODctNDMuMTgtNDEuODctMjMuNTUgMC00Mi44NSAxOS42My00Mi44NSA0MS44NyAwIDIyLjU3IDE5LjMgNDIuMiA0Mi44NSA0Mi4yIDIzLjkyIDAgNDMuMTgtMTkuNjMgNDMuMTgtNDIuMnptNzA1LjYzIDEuMzFjMC00OC43NCAzOS41OC04MS43OCA3NS41Ny04MS43OCAyNC41MyAwIDM4LjYgNy41MiA0OC4wOCAyMS45MmwzLjc3LTE5aDM2Ljc5djE1NS40aC0zNi43OWwtNC43NS0xNmMtMTAuNzkgMTEuNzgtMjQuMjEgMTktNDcuMSAxOS0zNS4zMy0uMDUtNzUuNTctMzEuMTMtNzUuNTctNzkuNTR6bTEyNS42MS0uMzNjLS4wOS0yMy41MjctMTkuNDctNDIuODM1LTQzLTQyLjgzNS0yMy41OSAwLTQzIDE5LjQxMS00MyA0M3YuMTY1YzAgMjEuNTkgMTkuMyA0MC44OSA0Mi44NiA0MC44OSAyMy44NSAwIDQzLjE0LTE5LjMgNDMuMTQtNDEuMjJ6TTk0NS43OCAyMlY0aC00MC4yM3YxNTUuMzloNDAuMjNWNzUuNjZjMC0yNS4xOSAxMi40NC0zOC4yNyAzNC0zOC4yNyAxLjQzIDAgMi43OS4xIDQuMTIuMjNMOTkxLjM2LjExYy0yMC45Ny4xMS0zNi4xNyA3LjMtNDUuNTggMjEuODl6bS00MDQuMjcuMDF2LTE4bC00MC4yMy4wOS4zNCAxNTUuMzcgNDAuMjMtLjA5LS4yMi04My43MmMtLjA2LTI1LjE4IDEyLjM1LTM4LjI5IDMzLjkzLTM4LjM0IDEuMzc2LjAwNCAyLjc1Mi4wODEgNC4xMi4yM0w1ODcuMSAwYy0yMSAuMTctMzYuMjIgNy4zOS00NS41OSAyMi4wMXpNMzM4Ljg4IDk5LjJWNC4wMWg0MC4yMlY5NC4zYzAgMTkuOTUgMTEuMTIgMzEuNzMgMzAuNDIgMzEuNzMgMjEuNTkgMCAzNC0xMy4wOSAzNC0zOC4yOFY0LjAxaDQwLjI0djE1NS4zOGgtNDAuMjF2LTE4Yy05LjQ4IDE0LjcyLTI0Ljg2IDIxLjkyLTQ2LjEyIDIxLjkyLTM1Ljk4LjAxLTU4LjU1LTI2LjE2LTU4LjU1LTY0LjExem0zOTEuNzQtMTcuNDhjLjA5LTQzLjUxIDMxLjIzLTgwLjc0IDgwLjYyLTgwLjY1IDQ1LjguMDkgNzguMTEgMzYuNzggNzggODAgLjAxIDQuMjczLS4zMyA4LjU0LTEgMTIuNzZsLTExOC40MS0uMjJjNC41NCAxOC42NSAxOS44OSAzMi4wOSA0My4xMiAzMi4xNCAxNC4wNiAwIDI5LjEyLTUuMTggMzguMy0xNi45NGwyNy40NCAyMmMtMTQuMTEgMTkuOTMtMzkgMzEuNjYtNjUuNDggMzEuNjEtNDYuNzUtLjE2LTgyLjY3LTM1LjIzLTgyLjU5LTgwLjd6bTExOC4xMi0xNi4xNGMtMi4yNi0xNS43LTE4LjU5LTI3Ljg0LTM3Ljg5LTI3Ljg3LTE4LjY1IDAtMzMuNzEgMTEuMDYtMzkuNjMgMjcuNzNsNzcuNTIuMTR6bS0yNjEuNCA1OS45NGwzNS43Ni0xOC43MmM1LjkxIDEyLjgxIDE3LjczIDIwLjM2IDM0LjQ4IDIwLjM2IDE1LjQzIDAgMjEuMzQtNC45MiAyMS4zNC0xMS44MiAwLTI1LTg0LjcxLTkuODUtODQuNzEtNjcgMC0zMS41MiAyNy41OC00OC4yNiA2MS43Mi00OC4yNiAyNS45NCAwIDQ4LjkyIDExLjQ5IDYxLjQgMzIuODNsLTM1LjQ0IDE4Ljc1Yy01LjI1LTEwLjUxLTE1LjEtMTYuNDItMjcuNTgtMTYuNDItMTIuMTQgMC0xOC4wNiA0LjI3LTE4LjA2IDExLjQ5IDAgMjQuMyA4NC43MSA4Ljg3IDg0LjcxIDY3IDAgMzAuMjEtMjQuNjIgNDguNTktNjQuMzUgNDguNTktMzMuODItLjAzLTU3LjQ2LTExLjE5LTY5LjI3LTM2Ljh6TTAgODEuNTRDMCAzNi43MyAzNi42My43NCA4Mi40My43NGMyNy45NDctLjE5NiA1NC4xODIgMTMuNzM3IDY5LjY3IDM3bC0zNC4zNCAxOS45MmE0Mi45NzIgNDIuOTcyIDAgMDAtMzUuMzMtMTguMzJjLTIzLjU1IDAtNDIuODUgMTkuNjMtNDIuODUgNDIuMiAwIDIyLjU3IDE5LjMgNDIuMiA0Mi44NSA0Mi4yYTQyLjUwMiA0Mi41MDIgMCAwMDM2LjMxLTIwbDM0IDIwLjI4Yy0xNS4zMDcgMjMuOTU1LTQxLjkwMiAzOC40MzEtNzAuMzMgMzguMjhDMzYuNjMgMTYyLjM0IDAgMTI1LjY2IDAgODEuNTR6IiBmaWxsPSIjMDA1NkQyIiBmaWxsLXJ1bGU9Im5vbnplcm8iLz48L3N2Zz4="
+                alt="Logo" height="20">
+        </a>
+
+        <!-- Mobile toggle -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav" >
+            <ul class="navbar-nav me-auto align-items-center">
+                <!-- Explore Dropdown -->
+                <li class="nav-item dropdown border-end-custom">
+                    <a class="nav-link dropdown-toggle" href="#" id="exploreDropdown" role="button"
+                        data-bs-toggle="dropdown">
+                        Explore
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">Option 1</a></li>
+                        <li><a class="dropdown-item" href="#">Option 2</a></li>
+                        <li><a class="dropdown-item" href="#">Option 3</a></li>
+                    </ul>
+                </li>
+
+                <!-- Search bar -->
+                <li class="nav-item mx-2"  >
+                    <div class="search-input" style="width: 120%;">
+                        <input type="text" class="form-control" placeholder="What to you want to learn?">
+                        <div class="search-icon">
+                            <i class="fa-solid fa-magnifying-glass" style="color: white;"></i>
+                        </div>
+                    </div>
+                </li>
+            </ul>
+
+            <!-- Buttons -->
+            <div class="d-flex">
+
+                <a class="nav-link me-2" href="#">Online Degree</a>
+                <a class="nav-link me-2" href="#">Careers</a>
+
+                <a href="#" class="btn btn-link me-2">Login</a>
+                <a href="#" class="btn btn-outline-success">Join for Free</a>
+            </div>
+        </div>
+    </nav>
+    <!-- section 1 -->
+    <ection class="sec1">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6 mt-5">
+                    <!-- content -->
+                    <img src="https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera_assets.s3.amazonaws.com/coursera_plus/landing_page/coursera-plus-blue.png?auto=format%2Ccompress&dpr=2&h=20"
+                        width="50%">
+                    <h1>Achieve your career goals with Coursear Plus</h1>
+                    <p>Subscribe to build job-ready skills from world-class institutions.</p>
+                    <p>₹5,055/month, cancel anytime</p>
+                    <button type="button" class="bnt btn-primary">Start 7-day Free Trial</button>
+                    <button type="button" class="btn btn-link">or ₹34,190/year with 14-day money-back guarantee</button>
+                </div>
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6 mt-3">
+                    <img src="https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://images.ctfassets.net/wp1lcwdav1p1/DMFk42PH8L9y9MeQ5xc7I/c55cade640bb097b0e5429b780ff7c98/redesigned-hero-image.png?auto=format%2Ccompress&dpr=2&w=679"
+                        width="100%">
+                </div>
+            </div>
+        </div>
+        </Section>
+
+        <!-- section 2 -->
+        <section class="sec2">
+            <h3>Learn from 350+ top universities and companies</h3>
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 col-sm-6 col-md-5 col-lg-12 col-xl-12">
+                        <img src="https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera_assets.s3.amazonaws.com/images/94d374b55f8a5d9bfbaaf42a578f7ac5.png?auto=format%2Ccompress&dpr=2"
+                            width="13%" />
+                        <img src="https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera_assets.s3.amazonaws.com/images/2fe47744cde1a0e41e409bf488e98027.png?auto=format%2Ccompress&dpr=2"
+                            width="13%" />
+                        <img src="https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera_assets.s3.amazonaws.com/images/f93d412349e801238d46a2b167695c43.png?auto=format%2Ccompress&dpr=2"
+                            width="13%" />
+                        <img src="https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera_assets.s3.amazonaws.com/images/e6636c6b8d2d141cbee6bf14f4b3d185.png?auto=format%2Ccompress&dpr=2"
+                            width="13%" />
+                        <img src="https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera_assets.s3.amazonaws.com/images/3c51760da56b41955094211c3a4cd179.png?auto=format%2Ccompress&dpr=2"
+                            width="13%" />
+                        <img src="https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera_assets.s3.amazonaws.com/images/c5ee723406a053a78a85bc35f5b50681.png?auto=format%2Ccompress&dpr=2"
+                            width="13%" />
+                        <img src="https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera_assets.s3.amazonaws.com/images/87602a05d6b80695359dc331f2a745a6.png?auto=format%2Ccompress&dpr=2"
+                            width="13%" />
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- section 4 -->
+        <section id="sec4">
+            <div class="row m-0 align-items-center">
+
+                <!-- image first->mobile, second ->desktp -->
+                <div class="col-12 col-md-6 col-lg-5 text-center order-1 order-md-2">
+                    <img src="https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera_assets.s3.amazonaws.com/images/04f290c8baa586175eff911ee952c6a4.png?auto=format%2Ccompress&dpr=2&w=541&h=379"
+                        class="img-fluid" alt="Career benefits" />
+                </div>
+
+                <!-- text second->mobile, first->desktp -->
+                <div class="col-12 col-md-6 col-lg-7 ps-5 pe-4 order-2 order-md-1">
+                    <h2 class="ps-4">
+                        77% of learners report career benefits, like landing a new job, earning a promotion,
+                        gaining applicable skills, and more.¹
+                    </h2>
+                    <button class="btn mt-4" style="padding: 12px 24px; margin-left: 30px;">Start 7-day Free Trial</button>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- section 5 -->
+        <section class="sec5" style="background-color: white">
+            <div class="container">
+                <div class="row align-items-center"
+                    style="background-color: #f0f6ff; border-radius: 20px; width: 140%;">
+                    <!-- Left Side -->
+                    <div class="col-lg-4 col-xl-4 mb-4 " style=" width: 29%;">
+                        <h2 class="ps-2 pe-5 fw-semibold">Career skills that work</h2>
+                        <button class="btn mt-1" style="padding: 8px 8px;">Start 7-day Free Trial</button>
+                    </div>
+
+                    <!-- Right Side -->
+                    <div class="col-12 col-sm-12 col-md-12 col-lg-8" style="margin-right: 40px; ">
+                        <div class="row mt-2">
+
+                            <!-- Card 1 -->
+                            <div class="col-12 col-sm-12 col-md-4 col-lg-4 col-xl-4 card-main">
+                                <div class="card h-100">
+                                    <img src="UM.png" class="card-img" alt="course image">
+                                    <div class="card-body">
+                                        <div class="d-flex align-items-center mb-2">
+                                            <img src="https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-university-assets.s3.amazonaws.com/70/de505d47be7d3a063b51b6f856a6e2/New-Block-M-Stacked-Blue-295C_600x600.png"
+                                                class="logoos" alt="logo">
+                                            <small>University of Michigan</small>
+                                        </div>
+                                        <h6 class="fw-bold mb-1">Python for Everybody</h6>
+                                        <small>Beginner · Specialization</small>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Card 2 -->
+                            <div class="col-12 col-sm-12 col-md-4 col-lg-4 col-xl-4 card-main">
+                                <div class="card h-100">
+                                    <img src="VU.png" class="card-img" alt="course image">
+                                    <div class="card-body">
+                                        <div class="d-flex align-items-center mb-2">
+                                            <img src="https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/http://coursera-university-assets.s3.amazonaws.com/89/63fef0315140268d5c0f66eee8e85e/VU_360x360.png"
+                                                class="logoos" alt="logo">
+                                            <small class="ps-1">Vanderbilt University</small>
+                                        </div>
+                                        <h6 class="fw-bold mb-1">Prompt Engineering</h6>
+                                        <small>Beginner · Specialization</small>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Card 3 -->
+                            <div class="col-12 col-sm-12 col-md-4 col-lg-4 col-xl-4 card-main">
+                                <div class="card h-100">
+                                    <img src="IBM.png" class="card-img" alt="course image">
+                                    <div class="card-body">
+                                        <div class="d-flex align-items-center mb-2">
+                                            <img src="https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/http://coursera-university-assets.s3.amazonaws.com/bb/f5ced2bdd4437aa79f00eb1bf7fbf0/IBM-Logo-Blk---Square.png"
+                                                class="logoos" alt="logo">
+                                            <small class="ps-1">IBM</small>
+                                        </div>
+                                        <h6 class="fw-bold mb-1">IBM Data Science</h6>
+                                        <small>Beginner · Professional Certificate</small>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <!-- Show More Button -->
+                        <div class="mt-3 text-start">
+                            <button class="btn mb-3 " style="margin-left: 50px; width: 20%;">Show 8 more</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 6-->
+        <section class="sec6">
+            <div class="container">
+                <div class="row">
+                    <div>
+                        <h2>Search 10,000+ learning programs</h2>
+                    </div>
+                    <div class="custom-search d-flex align-items-center border rounded px-2 py-1">
+                        <span class="search-icon-left ">
+                            <i class="fa-solid fa-magnifying-glass px-2" style="scale: 0.8;"></i>
+                        </span>
+                        <input type="text" class="form-control  custom-input" placeholder="e.g. Machine Learning">
+                        <button type="submit" class="btn btn-primary search-icon-right"
+                            style="width: 4%; border-radius: 5px;">
+                            <i class="fa-solid fa-magnifying-glass" style="scale: 0.8;"></i>
+                        </button>
+                    </div>
+                    <div class="clicks" style="text-align: center; margin-top: 2%;">
+                        <span style="font-weight: 600; margin-right: 10px; font-size: 14px;">Popular</span>
+                        <a href="#"><button>Business</button></a>
+                        <a href="#"><button>Computer Science</button></a>
+                        <a href="#"><button>Data Science</button></a>
+                        <a href="#"><button>Health</button></a>
+                        <a href="#"><button>Information Technology</button></a>
+                        <a href="#"><button>Arts and Humanities</button></a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTTION 7 -->
+        <section class="sec7 mb-4">
+            <div class="container">
+                <div class="row" style="padding: 0px 50px 0px 0px;">
+                    <h2 style="font-weight: 600; font-size: 1.7rem; " class="mb-4">What subscribers are achieving
+                        through
+                        learning</h2>
+
+
+                    <div class="col-0 col-sm-0 col-md-0 col-lg-4 col-xl-4">
+                        <div class="card1 h-100 border">
+                            <!-- <div class="card-body7"> -->
+                            <div class="d-flex align-items-center mb-2">
+                                <img src="https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera_assets.s3.amazonaws.com/images/4c1519ae23ed104e3b1d4d6fa51ac1ac.png?auto=format%2Ccompress&dpr=2&w=64&h=64&fit=crop"
+                                    class="card-img-7" alt="subcribers">
+                                <h6>Abigail P.</h6>
+                            </div>
+                            <p class="text-muted">"I have a full-time job and 3 kids. I needed the flexibility offered
+                                by
+                                Coursera Plus in order to achieve my goals. My Coursera Plus subscription motivated me
+                                to keep
+                                learning."</p>
+                            <!-- </div> -->
+                        </div>
+                    </div>
+
+                    <div class="col-0 col-sm-0 col-md-0 col-lg-4 col-xl-4">
+                        <div class="card1 h-100 border">
+                            <!-- <div class="card-body7"> -->
+                            <div class="d-flex align-items-center mb-2 upper">
+                                <img src="https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera_assets.s3.amazonaws.com/images/1b0cea526b6c74fa63a856dc5c6c236c.png?auto=format%2Ccompress&dpr=2&w=64&h=64&fit=crop"
+                                    class="card-img-7" alt="subcribers">
+                                <h6>Shi Jie F.</h6>
+                            </div>
+                            <p class="text-muted">"Coursera Plus keeps me motivated to learn. With each course, I’m
+                                getting more
+                                value out of my subscription. I can access almost anything with Coursera Plus!"</p>
+                            <!-- </div> -->
+                        </div>
+                    </div>
+
+                    <div class="col-0 col-sm-0 col-md-0 col-lg-4 col-xl-4">
+                        <div class="card1 h-100 border">
+                            <!-- <div class="card-body7"> -->
+                            <div class="d-flex align-items-center mb-2">
+                                <img src="https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera_assets.s3.amazonaws.com/images/fe1400b5e7961760164fc58ea2737840.png?auto=format%2Ccompress&dpr=2&w=64&h=64&fit=crop"
+                                    class="card-img-7" alt="subcribers">
+                                <h6>Inés K.</h6>
+                            </div>
+                            <p class="text-muted">"I really appreciate the flexibility I get with Coursera Plus. I can
+                                try any
+                                course and switch to another one for no additional cost. This motivates me to learn even
+                                more!"
+                            </p>
+                            <!-- </div> -->
+                        </div>
+                    </div>
+                </div>
+        </section>
+
+        <!-- section-8 -->
+        <section class="row">
+            <div class="card1 col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12  ">
+                <h2 class="head text-center py-4">Plans for you or your team</h2>
+                <div class="button1 d-flex justify-content-center mt-3 g-0">
+                    <button type="button" class="btn btn-primary" style="background-color: #0056d2!important;">For
+                        Individuals</button>
+                    <a href="#container" class="btn btn-light">For Teams</a>
+                    <!-- <label for="showTeams" class="btn btn-light">For Teams</label> -->
+
+                </div>
+            </div>
+
+            <!-- Pricing Cards -->
+            <div class="row col-12 g-4" style="border: none; height: 100%;">
+                <!-- Card 1 -->
+                <div class="plan-card col-4 " style=" border: none; height: 80%; width: 19%;">
+                    <h5 class="fw-bold text-center ">Single learning program</h5>
+                    <p class="text-center">Learn a single topic or skill and earn a credential</p>
+                    <div class="plan-price text-center p-4 fs-5%">₹4,198 – ₹6,769 <span
+                            class="fs-6 fw-bold">/month</span></div>
+                    <p class="font text-center fw-normal pb-4">Visit an individual course or Specialization page to
+                        purchase.
+                    </p>
+                    <hr>
+                    <div class="d-flex align-items-start gap-2">
+                        <i class="bi bi-check text-primary"></i>
+                        <span>Access all courses within the learning program.</span>
+                    </div>
+                    <hr>
+                    <div class="d-flex align-items-start gap-2">
+                        <i class="bi bi-check text-primary"></i>
+                        <span>Earn a certificate upon completion after your trial ends.</span>
+                    </div>
+
+                </div>
+
+
+
+                <!-- Card 2 (Popular) -->
+                <div class="g-0" style="border: none; width: 20%; height: 90%;">
+
+                    <div class="plan-card2 col-4" style=" border: #0056d2 3px solid; height: 120%; width: 93%;">
+                        <h6 class="head text-center " style="background-color: #0056d2; color: white;">Most Popular</h6>
+                        <div class="column m-2">
+                            <div class="p-3">
+
+                                <h5 class="fw-bold text-center">Coursera Plus Monthly</h5>
+                                <p class="para text-center">Complete multiple courses and earn credentials in the short
+                                    term</p>
+                                <div class="plan-price  text-center">₹5,055 <span class="fs-6 fw-bold">/month</span>
+                                </div>
+                                <button class="btn1 btn-primary card-btn mt-3">Start 7-day free trial</button>
+                                <p class="mt-3 text-center fw-bold pb-5 pt-2">Cancel anytime</p>
+                                <hr>
+                                <div class="d-flex align-items-start gap-2">
+                                    <i class="bi bi-check text-primary "></i>
+                                    <span>Access 10,000+ courses
+                                        and Specializations from 170+ leading companies and
+                                        universities</span>
+                                </div>
+                                <hr>
+                                <div class="d-flex align-items-start gap-2">
+                                    <i class="bi bi-check text-primary"></i>
+                                    <span>Earn unlimited
+                                        certificates after your trial ends</span>
+                                </div>
+                                <hr>
+                                <div class="d-flex align-items-start gap-2">
+                                    <i class="bi bi-check text-primary"></i>
+                                    <span>Learn job-relevant
+                                        skills and tools with 1,000+ applied projects and hands-on
+                                        labs from industry experts</span>
+                                </div>
+                                <hr>
+                                <div class="d-flex align-items-start gap-2">
+                                    <i class="bi bi-check text-primary"></i>
+                                    <span>Choose from more than
+                                        15 Professional Certificate programs from industry
+                                        leaders like Google, Facebook, and more</span>
+                                </div>
+
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class=" card3Annual col-4" style="border: none; margin-left: -12px; width: 20%;">
+                    <div class="plan-card3  ms-6" style=" border: none; height: 90%; width: 100%;">
+                        <h5 class="fw-bold text-center">Coursera Plus Annual</h5>
+                        <p class="card3 text-center">Combine flexibility and savings with long-term learning goals</p>
+                        <div class="plan-price text-center fw-bold">₹34,190 <span class="fs-6 fw-bold">/year</span>
+                        </div>
+                        <button class="btn-light btn-outline-primary p-2 m-3 fw-bold "
+                            style="background-color: white;"><span class="butt" style="color: blue!important;">Try
+                                Coursera Plus Annual</span></button>
+
+                        <p class="mt-3 fw-bold pb-5 pt-2">14-day money-back guarantee</p>
+                        <hr>
+                        <p>Everything included in the monthly plan, plus:</p>
+                        <div class="d-flex align-items-start gap-2">
+                            <i class="bi bi-check text-primary"></i>
+                            <span>Save when you pay up front for the year</span>
+                        </div>
+                        <hr>
+                        <div class="d-flex align-items-start gap-2">
+                            <i class="bi bi-check text-primary"></i>
+                            <span>Enjoy maximum
+                                flexibility to achieve work/life balance and learn at your own
+                                pace</span>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="container">
+            <div class="row">
+                <div class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-6 performance">
+                    <h1>Accelerate team performance</h1>
+                    <p>Help employees master new skills and reach their goals with access to world-class learning
+                        programs from
+                        Coursera for Teams.</p>
+                </div>
+                <div class="col-xl-6">
+                    <div class="card" style="width: 50%; height: 100%;">
+                        <div class="card-body" style="border: rgb(45, 45, 219) 3px solid; ">
+                            <h5 class="card-title text-center mt-3 fw-bold">Coursera for Teams</h5>
+                            <h6 class="user text-center p-1">For 5-125 Users</h6>
+                            <h3 class="date text-center fw-bold fs-50px">$319 /year</h3>
+                            <p class="user-text text-center">Per user for 12 months</p>
+                            <button class="btn2 btn-primary ">Get Started</button>
+                            <p class="card-text text-center p-4 fw-bold">14-day money-back guarantee</p>
+                            <hr>
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item" style="padding-bottom: 25px;">Upskill 5 to 125 employees
+                                </li>
+                                <li class="list-group-item" style="padding-top: 20px; padding-bottom: 25px;">Unlimited
+                                    access to 8,500
+                                    learning opportunities</li>
+                                <li class="list-group-item" style="padding-top: 20px; padding-bottom: 25px;">Program
+                                    setup and launch
+                                    tools</li>
+                                <li class="list-group-item" style="padding-top: 20px;">Analytics and benchmarking
+                                    dashboard</li>
+
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="sec9">
+            <div class="container query my-5">
+                <h2 class="heading mt-5 mb-5">Frequently asked questions</h2>
+                <div class="accordion accordion-flush border border-secondary"
+                    style="--bs-border-opacity: .5; padding : 20px; border-radius:10px;" id="accordionFlushExample">
+                    <div class="accordion-item ">
+                        <h2 class="accordion-header" id="flush-headingOne">
+                            <button class="accordion-button collapsed btn" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#flush-collapseOne" aria-expanded="false"
+                                aria-controls="flush-collapseOne">
+                                Can I try Coursera Plus first, to make sure it's right for me?
+                            </button>
+                        </h2>
+                        <div id="flush-collapseOne" class="accordion-collapse collapse"
+                            aria-labelledby="flush-headingOne" data-bs-parent="#accordionFlushExample">
+                            <div class="accordion-body drop-matter">Yes! We have two options, depending on which payment
+                                plan you
+                                choose.<br><br>
+                                If you opt to make monthly payments, you can take advantage of a 7-day free trial to
+                                experience
+                                learning
+                                with Coursera Plus before you decide to purchase. We do capture your payment information
+                                when
+                                you
+                                subscribe, but you won't be charged until the end of your 7-day free trial. So, if you
+                                decide
+                                Coursera
+                                Plus isn't right for you, just cancel during the trial period and there will be no
+                                charge.<br><br>
+                                If you opt to make an annual payment, you'll have up to 14 days to submit a refund
+                                request
+                                if
+                                you decide
+                                that Coursera Plus isn't right for you. The process is simple—just go to your My <a
+                                    href="#">Purchases page</a>
+                                within
+                                14 days of your payment and submit a refund request. No additional information is
+                                required.
+                                Please note
+                                that any certificates that you earn within your first 14 days will be revoked if you
+                                decide
+                                to
+                                get a
+                                refund within that period.<br><br>
+                                For additional information, please see our full <a href="#">refund policy</a>.</div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="flush-headingTwo">
+                            <button class="accordion-button collapsed btn" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#flush-collapseTwo" aria-expanded="false"
+                                aria-controls="flush-collapseTwo">
+                                What is included in Coursera Plus?
+                            </button>
+                        </h2>
+                        <div id="flush-collapseTwo" class="accordion-collapse collapse"
+                            aria-labelledby="flush-headingTwo" data-bs-parent="#accordionFlushExample">
+                            <div class="accordion-body drop-matter">With your Coursera Plus subscription, you get
+                                unlimited
+                                access to more
+                                than
+                                10,000 courses, Projects,
+                                Specializations, and Professional Certificate programs in a variety of domains,
+                                including
+                                data
+                                science,
+                                business, computer science,
+                                health, personal development, humanities, and more. The majority of courses on Coursera
+                                are
+                                included.
+                                Certain courses, Specializations,
+                                and Professional Certificate programs are excluded. Coursera Plus also does not include
+                                degrees
+                                or
+                                MasterTrack™ Certificate programs.
+                                To determine if a particular offering is included, look for the Coursera Plus badge, or
+                                check
+                                this <a href="#">list
+                                    of included content</a>.</div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="flush-headingThree">
+                            <button class="accordion-button collapsed btn" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#flush-collapseThree" aria-expanded="false"
+                                aria-controls="flush-collapseThree">
+                                Will I save money with Coursera Plus?
+                            </button>
+                        </h2>
+                        <div id="flush-collapseThree" class="accordion-collapse collapse"
+                            aria-labelledby="flush-headingThree" data-bs-parent="#accordionFlushExample">
+                            <div class="accordion-body drop-matter">Yes. If you're taking more than 1 course regularly,
+                                you
+                                could save up to
+                                30%
+                                every month. The more you learn, the more you save.</div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item d-flex align-items-center"
+                        style="margin-left: 38%; margin-top: 17px; margin-bottom: 20px;">
+                        <h2 class="accordion-header" id="flush-headingFive">
+                            <button class="accordion-button collapsed show-button" type="button"
+                                data-bs-toggle="collapse" data-bs-target="#flush-collapseFive" aria-expanded="false"
+                                aria-controls="flush-collapseFive">
+                                <a href="#">Show all 8 frequently asked questions</a>
+                            </button>
+
+                        </h2>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- --------------------------------------- -->
+        <section class="sec10">
+            <div class="container-fluid text-center py-4 my-5" style="background-color: #0057d1;">
+                <img src="https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera_assets.s3.amazonaws.com/images/53405f7f3dd342ada40d32c06bbe54ab.png?auto=format%2Ccompress&dpr=2"
+                    class="rounded mx-auto d-block" style="width: 20%;"> <br>
+                <span class="mb-3" style="color: white; font-size: 13.5px;">Achieve your career goals with Coursera
+                    Plus</span><br>
+                <button type="button" class="button btn-primary my-2">Start 7-days Free
+                    Trail</button><br>
+                <span style="color: white;">₹5,055/month, cancel anytime</span>
+            </div>
+
+            <!-- <div class="container">
+        <hr>
+    </div> -->
+        </section>
+
+
+        <!-- section-a  -->
+        <section class="sec11" style="background-color: #f2f5fa; margin-top: -45px;">
+            <div class="container my-4 py-5 ">
+                <div class="row">
+                    <div class="col-md-3 skills-column">
+                        <h5 style="margin-bottom: -5px;">Technical Skills</h5>
+                        <a href="https://www.coursera.org/courses?query=chatgpt">ChatGPT</a><br>
+                        <a href="https://www.coursera.org/courses?query=coding">Coding</a><br>
+                        <a href="https://www.coursera.org/courses?query=computer%20science&topic=Computer%20Science">Computer
+                            Science</a><br>
+                        <a href="https://www.coursera.org/courses?query=cybersecurity">Cybersecurity</a><br>
+                        <a href="https://www.coursera.org/courses?query=devops">DevOps</a><br>
+                        <a href="https://www.coursera.org/courses?query=ethical%20hacking">Ethical Hacking</a><br>
+                        <a href="https://www.coursera.org/courses?query=generative%20ai">Generative AI</a><br>
+                        <a href="https://www.coursera.org/courses?query=java">Java Programming</a><br>
+                        <a href="https://www.coursera.org/courses?qery=python">Python</a><br>
+                        <a href="https://www.coursera.org/courses?query=web%20development">Web Development</a><br>
+                    </div>
+
+                    <div class="col-md-3 skills-column">
+                        <h5 style="margin-bottom: -5px;">Analytical Skills</h5>
+                        <a href="https://www.coursera.org/courses?query=artificial%20intelligence">Artificial
+                            Intelligence</a><br>
+                        <a href="https://www.coursera.org/courses?query=big%20data">Big Data</a><br>
+                        <a href="https://www.coursera.org/courses?query=business%20analysis">Business Analysis</a><br>
+                        <a href="https://www.coursera.org/courses?query=data%20analytics">Data Analytics</a><br>
+                        <a href="https://www.coursera.org/courses?query=data%20science&topic=Data%20Science">Data
+                            Science</a><br>
+                        <a href="https://www.coursera.org/courses?query=financial%20modeling">Financial Modeling</a><br>
+                        <a href="https://www.coursera.org/courses?query=machine%20learning&skills=Machine%20Learning">Microsoft
+                            Excel</a><br>
+                        <a href="https://www.coursera.org/courses?query=microsoft%20excel">Java Programming</a><br>
+                        <a href="https://www.coursera.org/courses?query=microsoft%20power%20bi">Microsoft Power
+                            BI</a><br>
+                        <a href="https://www.coursera.org/courses?query=sql">SQL</a><br>
+                    </div>
+
+                    <div class="col-md-3 skills-column">
+                        <h5 style="margin-bottom: -5px;">Business Skills</h5>
+                        <a href="https://www.coursera.org/courses?query=artificial%20intelligence">Accounting</a><br>
+                        <a href="https://www.coursera.org/courses?query=big%20data">Digital Marketing</a><br>
+                        <a href="https://www.coursera.org/courses?query=business%20analysis">E-commerce</a><br>
+                        <a href="https://www.coursera.org/courses?query=data%20analytics">Finance</a><br>
+                        <a
+                            href="https://www.coursera.org/courses?query=data%20science&topic=Data%20Science">Google</a><br>
+                        <a href="https://www.coursera.org/courses?query=financial%20modeling">Graphic Design</a><br>
+                        <a
+                            href="https://www.coursera.org/courses?query=machine%20learning&skills=Machine%20Learning">IBM</a><br>
+                        <a href="https://www.coursera.org/courses?query=microsoft%20excel">Marketing</a><br>
+                        <a href="https://www.coursera.org/courses?query=microsoft%20power%20bi">Project
+                            Management</a><br>
+                        <a href="https://www.coursera.org/courses?query=sql">Social Media Marketing</a><br>
+                    </div>
+
+                    <div class="col-md-3 skills-column">
+                        <h5 style="margin-bottom: -5px;">Career Resources</h5>
+                        <a href="https://www.coursera.org/courses?query=artificial%20intelligence">Essential IT
+                            Certifications</a><br>
+                        <a href="https://www.coursera.org/courses?query=big%20data">High-Income Skills to Learn</a><br>
+                        <a href="https://www.coursera.org/courses?query=business%20analysis">How to Get a PMP
+                            Certification</a><br>
+                        <a href="https://www.coursera.org/courses?query=data%20analytics">How to Learn Artificial
+                            Intelligence</a><br>
+                        <a href="https://www.coursera.org/courses?query=data%20science&topic=Data%20Science">Popular
+                            Cybersecurity Certifications</a><br>
+                        <a href="https://www.coursera.org/courses?query=financial%20modeling">Popular Data Analytics
+                            Certifications</a><br>
+                        <a href="https://www.coursera.org/courses?query=machine%20learning&skills=Machine%20Learning">What
+                            Does
+                            a Data Analyst Do?</a><br>
+                        <a href="https://www.coursera.org/courses?query=microsoft%20excel">Career Development
+                            Resources</a><br>
+                        <a href="https://www.coursera.org/courses?query=microsoft%20power%20bi">Career Aptitude
+                            Test</a><br>
+                        <a href="https://www.coursera.org/courses?query=sql">Share your Coursera Learning Story</a><br>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- section-b -->
+        <section class="sec12" style="background-color:#f2f5fa; margin-top: -24px;">
+            <div class="container my-4 py-4">
+                <div class="row mb-4">
+                    <div class="col-md-3 skills-column">
+                        <h5 style="margin-bottom: -5px;">Technical Skills</h5>
+                        <a href="https://www.coursera.org/courses?query=chatgpt">About</a><br>
+                        <a href="https://www.coursera.org/courses?query=coding">What We Offer</a><br>
+                        <a
+                            href="https://www.coursera.org/courses?query=computer%20science&topic=Computer%20Science">Leadership</a><br>
+                        <a href="https://www.coursera.org/courses?query=cybersecurity">Careers</a><br>
+                        <a href="https://www.coursera.org/courses?query=devops">DevOps</a><br>
+                        <a href="https://www.coursera.org/courses?query=ethical%20hacking">Coursera Plus</a><br>
+                        <a href="https://www.coursera.org/courses?query=generative%20ai">Professional
+                            Certificates</a><br>
+                        <a href="https://www.coursera.org/courses?query=java">MasterTrack® Certificates</a><br>
+                        <a href="https://www.coursera.org/courses?qery=python">Degrees</a><br>
+                        <a href="https://www.coursera.org/courses?query=web%20development">For Enterprise</a><br>
+                        <a href="https://www.coursera.org/courses?query=web%20development">For Government</a><br>
+                        <a href="https://www.coursera.org/courses?query=web%20development">For Campus</a><br>
+                        <a href="https://www.coursera.org/courses?query=web%20development">Become a Partner</a><br>
+                        <a href="https://www.coursera.org/courses?query=web%20development">Social Impact</a><br>
+                        <a href="https://www.coursera.org/courses?query=web%20development">ECTS Credit
+                            Recommendations</a><br>
+                    </div>
+
+                    <div class="col-md-3 skills-column">
+                        <h5 style="margin-bottom: -5px;">Community</h5>
+                        <a href="https://www.coursera.org/courses?query=chatgpt">Learners</a><br>
+                        <a href="https://www.coursera.org/courses?query=coding">Partners</a><br>
+                        <a href="https://www.coursera.org/courses?query=computer%20science&topic=Computer%20Science">Beta
+                            Testers</a><br>
+                        <a href="https://www.coursera.org/courses?query=cybersecurity">Blog</a><br>
+                        <a href="https://www.coursera.org/courses?query=devops">The Coursera Podcast</a><br>
+                        <a href="https://www.coursera.org/courses?query=ethical%20hacking">Tech Blog</a><br>
+                    </div>
+
+                    <div class="col-md-3 skills-column">
+                        <h5 style="margin-bottom: -5px;">More</h5>
+                        <a href="https://www.coursera.org/courses?query=chatgpt">Press</a><br>
+                        <a href="https://www.coursera.org/courses?query=coding">Investors</a><br>
+                        <a
+                            href="https://www.coursera.org/courses?query=computer%20science&topic=Computer%20Science">Terms</a><br>
+                        <a href="https://www.coursera.org/courses?query=cybersecurity">Privacy</a><br>
+                        <a href="https://www.coursera.org/courses?query=devops">Help</a><br>
+                        <a href="https://www.coursera.org/courses?query=ethical%20hacking">Ethical Hacking</a><br>
+                        <a href="https://www.coursera.org/courses?query=generative%20ai">Contact</a><br>
+                        <a href="https://www.coursera.org/courses?query=java">Articles</a><br>
+                        <a href="https://www.coursera.org/courses?qery=python">Directory</a><br>
+                        <a href="https://www.coursera.org/courses?query=web%20development">Affiliates</a><br>
+                        <a href="https://www.coursera.org/courses?query=web%20development">Modern Slavery
+                            Statement</a><br>
+                        <a href="https://www.coursera.org/courses?query=web%20development">Manage Cookie
+                            Preferences</a><br>
+                    </div>
+
+                    <div class="col-md-3 img">
+
+                        <a href="https://apps.apple.com/us/app/coursera-grow-your-career/id736535961"><img
+                                src="https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://d3njjcbhbojbot.cloudfront.net/web/images/icons/download_on_the_app_store_badge_en.svg?auto=format%2Ccompress&dpr=2&w=152&h=45&q=40"
+                                class="rounded d-block"></a>
+                        <a href="https://play.google.com/store/apps/details?id=org.coursera.android"><img
+                                src="https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://d3njjcbhbojbot.cloudfront.net/web/images/icons/en_generic_rgb_wo_45.png?auto=format%2Ccompress&dpr=2&w=152&h=45&q=40"
+                                class="rounded d-block"></a>
+                        <img src="https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://d3njjcbhbojbot.cloudfront.net/web/images/icons/2018-B-Corp-Logo-Black-S.png?auto=format%2Ccompress&dpr=2&w=151&h=120&q=40"
+                            style="width: 27%; height: 25%; margin-left: 20%;" class="rounded" alt="...">
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <!-- --------------------- -->
+
+        <!-- <div class="container" style="border: #0057d1 1px solid;">
+        <hr>
+    </div> -->
+        <section class="sec13" style="background-color: #f2f5fa; margin-top: -24px;">
+
+            <div class="row align-items-center py-4">
+                <hr style="width: 90%; margin-left: 5%">
+                <div class="col-md-6">
+
+                    <p class="mb-5 mt-5" style="margin-left: 50px; font-size: 12px;">© 2025 Coursera Inc. All rights
+                        reserved.</p>
+                </div>
+                <div class="col-md-6 icons-footer d-flex justify-content-end gap-1">
+                    <i class="fa-brands fa-facebook"></i>
+                    <i class="fa-brands fa-linkedin"></i>
+                    <i class="fa-brands fa-twitter"></i>
+                    <i class="fa-brands fa-youtube"></i>
+                    <i class="fa-brands fa-square-instagram"></i>
+                    <i class="fa-brands fa-tiktok"></i>
+
+                </div>
+            </div>
+
+        </section>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
+            crossorigin="anonymous"></script>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+            crossorigin="anonymous"></script>
+</body>
+
+</html>
